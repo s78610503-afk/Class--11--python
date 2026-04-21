@@ -1,0 +1,10 @@
+# my class 11th pcm calculator
+print(("--- Result Calculator ---"))
+#we use it int() because marks are whole numbers :
+p=int(input("enter physics marks"))
+c=int(input("enter chemistry marks"))
+m=int(input("enter maths marks"))
+#Addition them up
+Total=p+c+m
+print("great!")
+print("your totall pcm score is :",Total)
